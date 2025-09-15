@@ -1,1 +1,0 @@
-# internship-task-1-customer-story-EDA-
